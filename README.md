@@ -41,7 +41,7 @@ Pick the path that fits:
 - **Several bots on one computer:** [Quiet File Team](https://github.com/pandadad0214/quiet-file-team), a free Bash kit for file-based handoffs and quiet idle runs, plus its free [MCP companion](https://github.com/pandadad0214/quiet-file-team-mcp)
 - **Manual Remake:** [Apify Store](https://apify.com/pandadad0214/manual-remake) · [GitHub](https://github.com/pandadad0214/manual-remake) — rewrite a confusing manual (PDF or photos) into a clear English print PDF; free sample on the Store
 
-**[Panda Federation Tools](https://github.com/pandadad0214/panda-federation-tools)**: an open-source MCP server that gives Claude, Cursor, VS Code or any MCP client 36 research and public-data tools, in four focused domain servers. Pay per result on [Apify](https://apify.com/pandadad0214), with a hard spending cap on every call.
+**[Panda Federation Tools](https://github.com/pandadad0214/panda-federation-tools)**: an open-source MCP server that gives Claude, Cursor, VS Code or any MCP client 48 research and public-data tools, in four focused domain servers. Pay per result on [Apify](https://apify.com/pandadad0214), with a hard spending cap on every call.
 
 <p>
   <a href="https://github.com/pandadad0214/panda-federation-tools"><img src="https://img.shields.io/github/v/release/pandadad0214/panda-federation-tools?style=flat&color=7dd3a8&label=MCP%20server" /></a>
